@@ -1,0 +1,71 @@
+body.page-bg {
+    min-height: 100vh;
+    background: url('../images/background.png') center center / cover no-repeat fixed;
+    position: relative;
+}
+
+body.page-bg::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 0;
+    pointer-events: none;
+}
+
+body.page-bg > * {
+    position: relative;
+    z-index: 1;
+}
+
+body.page-bg .navbar,
+body.page-bg .navbar-glass {
+    background: rgba(80, 80, 90, 0.45) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+body.page-bg .navbar .navbar-brand,
+body.page-bg .navbar .btn-outline-light {
+    color: #fff !important;
+}
+
+body.page-bg .hero-title,
+body.page-bg .hero-title + p {
+    color: #fff !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+body.page-bg .hero-sub {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+body.page-bg .card,
+body.page-bg .module-card {
+    background: rgba(255, 255, 255, 0.28) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s, background 0.2s;
+}
+
+body.page-bg .card:hover,
+body.page-bg .module-card:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.38) !important;
+}
+
+body.page-bg .card h6,
+body.page-bg .module-card h6 {
+    color: #1a1a2e;
+    font-weight: 600;
+}
+
+body.page-bg .login-card {
+    background: rgba(255, 255, 255, 0.35) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
